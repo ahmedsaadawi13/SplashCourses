@@ -82,7 +82,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/splashcourses.git
+git clone https://github.com/ahmedsaadawi13/splashcourses.git
 cd splashcourses
 ```
 
@@ -552,8 +552,8 @@ This project is provided as-is for educational and commercial use.
 ## Support
 
 For issues, feature requests, or contributions:
-- GitHub Issues: [your-repo-url]/issues
-- Documentation: [your-docs-url]
+- GitHub Issues: https://github.com/ahmedsaadawi13/splashcourses/issues
+- Email: ahmed.sha3ban13@gmail.com
 
 ## Credits
 
